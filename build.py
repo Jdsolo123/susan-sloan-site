@@ -174,15 +174,8 @@ def build() -> None:
         for key, value in theme.items():
             html = html.replace("@" + key, value)
         (OUT / f"{name}.html").write_text(html, encoding="utf-8")
-    links = "".join(
-        f'<a style="display:block;padding:2rem;margin:1rem;border:1px solid #888;background:{t["bg"]};color:{t["ink"]}" href="{n}.html">{i}. {n.title()}</a>'
-        for i, (n, t) in enumerate(THEMES.items(), 1)
-    )
-    (OUT / "index.html").write_text(
-        '<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">'
-        f'<title>Pick a colour</title><body style="font:2rem Georgia,serif;max-width:30rem;margin:auto;text-align:center">{links}',
-        encoding="utf-8",
-    )
+    # the bare link opens gray, the version she picked
+    (OUT / "index.html").write_text((OUT / "gray.html").read_text(encoding="utf-8"), encoding="utf-8")
 
 
 if __name__ == "__main__":
