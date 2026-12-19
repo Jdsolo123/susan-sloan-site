@@ -85,13 +85,13 @@ summary:focus-visible{outline:3px solid @ink;outline-offset:2px}
 details ul{padding:0 1.4rem 1rem}
 details h4{font-size:1.3rem;font-weight:600;padding:.5rem 1.4rem .25rem}
 </style></head><body>
-<nav><a href="#paintings">Paintings</a><a href="#jewelry">Jewelry</a><a href="#about">About</a><a href="#museums">Museums and shows</a><a href="#contact">Contact</a></nav>
+<nav><a href="#paintings">Painting</a><a href="#jewelry">Jewelry</a><a href="#about">About</a><a href="#museums">Museums and shows</a><a href="#contact">Contact</a></nav>
 <header>
 <div class="frame"><h1 class="sig"><img src="@Simg/emotionheader.jpg" alt="Susan Kasson Sloan"></h1></div>
 <p>Painter, jeweler, educator</p>
 </header>
 <main>
-<h2 id="paintings">Paintings</h2>
+<h2 id="paintings">Painting</h2>
 <div class="statement">
 <h3>Artist statement</h3>
 <p>My preferred way of painting is to select a limited color palette and simply apply paint to canvas. The critical part of the process is stepping back and taking time, sometimes a lot of time, to explore what I have instinctively done. Then the real work begins: where do I need to add, subtract, and alter to get to my goal of aesthetic harmony?</p>
