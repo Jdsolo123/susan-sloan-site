@@ -12,6 +12,7 @@ PAINTINGS = [
     ("New painting", "", "Title and details to come", "img/new-1.jpg"),
     ("New painting", "", "Title and details to come", "img/new-2.jpg"),
     ("New painting", "", "Title and details to come", "img/new-3.jpg"),
+    ("Triptych Beige", "15 × 45 in", "", "img/triptych-beige.webp"),
     ("Stormy Weather", "58 × 54 in", "Acrylic on canvas", "img/stormy-weather.jpg"),
     ("Flow", "56 × 56 in", "Collage, acrylic on canvas", "8104e9c5-549c-4956-8c46-dcad89d013ae/IMG_3138+reduced.jpg"),
     ("Extension", "48 × 26.25 in", "Acrylic on canvas, nails", "img/extension.jpg"),
@@ -153,7 +154,7 @@ def build() -> None:
     OUT.mkdir(exist_ok=True)
     paintings = "\n".join(
         f'<figure><img src="{path if path.startswith('img/') else K + path + '?format=1500w'}" alt="{escape(title)}, painting">'
-        f"<figcaption><h3>{escape(title)}</h3><p>{escape(medium)}{"<br>" + size if size else ""}</p></figcaption></figure>"
+        f"<figcaption><h3>{escape(title)}</h3><p>{"<br>".join(filter(None, [escape(medium), size]))}</p></figcaption></figure>"
         for title, size, medium, path in PAINTINGS
     )
     tiles = []
