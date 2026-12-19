@@ -108,8 +108,7 @@ details h4{font-size:1.3rem;font-weight:600;padding:.5rem 1.4rem .25rem}
 <div class="text">
 <img class="portrait" src="@K71fa3575-83a2-4985-b221-93b6b2c861a2/IMG_7995.jpg" alt="Susan Kasson Sloan">
 <p>Painter, jeweler and educator in the New York City area. Born in Brooklyn, New York, she studied at the High School of Music &amp; Art, Parsons, Queens College and the Art Students League.</p>
-<p>My paintings are built much the way I work in metal: I layer, scrape and file back until earlier surfaces show through. I care about structure and balance, and every mark is a decision.</p>
-<p>Teaching is an important part of my work. I have taught at the 92nd Street Y, Penland, Haystack, Pratt and The Art School at the Old Church in Demarest, New Jersey. In class I encourage students to take their time and experiment with materials.</p>
+<p>Teaching has been an important part of my life. I've been teaching metals classes for over 30 years. I taught at the 92nd Street Y for over 25 years and continue to teach at The Art School at the Old Church in Demarest, New Jersey. I also enjoyed teaching numerous workshops across the country.</p>
 </div>
 <h2 id="museums">Museums and shows</h2>
 @resume
