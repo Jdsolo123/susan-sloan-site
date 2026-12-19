@@ -26,7 +26,7 @@ PAINTINGS = [
 # id, file width, file height, then left, top, width, height of the photo inside the black bars
 JEWELRY_BOXES = "724,400,600,0,0,400,600;726,400,600,0,0,400,600;727,400,600,0,0,400,600;739,400,400,0,78,400,256;740,400,400,66,0,268,400;741,400,400,0,66,400,268;742,400,400,66,19,267,381;743,400,400,66,0,268,400;744,400,400,0,72,389,262;745,400,400,67,27,266,373;746,400,400,0,66,400,268;747,400,400,0,3,400,397;748,400,400,66,0,267,400;749,400,400,66,0,268,400;750,400,400,66,0,268,400;751,400,400,0,71,400,265;752,400,400,0,66,400,268;753,400,400,66,0,268,400;754,400,400,0,66,400,268;755,400,400,66,2,268,398"
 THEMES = {
-    "gray": dict(frame="#000", bg="#8f8c87", ink="#080807", soft="#1c1a18", sig="background:#8f8c87;isolation:isolate", flip="invert(1)"),
+    "gray": dict(frame="#000", bg="#8f8c87", ink="#080807", soft="#1c1a18"),
 }
 
 PAGE = """<!doctype html>
@@ -43,8 +43,8 @@ nav a{text-decoration:none;padding:.4rem 0}
 nav a:hover,nav a:focus-visible{text-decoration:underline}
 h1,h2,h3{font-weight:500;line-height:1.2}
 header{min-height:70svh;display:grid;place-content:center;justify-items:center;text-align:center;padding:2rem}
-.sig{width:min(88vw,720px);aspect-ratio:886/249;overflow:hidden;@sig}
-.sig img{mix-blend-mode:multiply;-webkit-mix-blend-mode:multiply;display:block;width:157%;margin-left:-56.6%;filter:blur(.6px) contrast(6) @flip}
+.sig{width:min(88vw,720px)}
+.sig img{display:block;width:100%;height:auto}
 header>p{margin-top:1.5rem;color:@soft}
 .frame{border:3px solid @frame;padding:clamp(.6rem,3vw,2rem)}
 .frame .sig{width:min(80vw,680px)}
@@ -89,12 +89,13 @@ details h4{font-size:1.3rem;font-weight:600;padding:.5rem 1.4rem .25rem}
 nav{gap:0 1.25rem;padding:.35rem .75rem;font-size:1.05rem}
 nav a{padding:.45rem 0;line-height:1.4}
 h2{font-size:2.1rem;padding-top:4.5rem}
-figure img[src*="triptych"]{width:100vw;max-width:100vw}
+figure{min-height:0;padding:1.75rem 6vw}
+figure img[src*="triptych"]{width:calc(100% + 12vw);max-width:none}
 }
 </style></head><body>
 <nav><a href="#paintings">Painting</a><a href="#jewelry">Jewelry</a><a href="#about">About</a><a href="#museums">Museums and shows</a><a href="#contact">Contact</a></nav>
 <header>
-<div class="frame"><h1 class="sig"><img src="@Simg/emotionheader.jpg" alt="Susan Kasson Sloan"></h1></div>
+<div class="frame"><h1 class="sig"><img src="img/signature.png" width="1400" height="393" alt="Susan Kasson Sloan"></h1></div>
 <p>Painter, Jeweler, Educator, Juror</p>
 </header>
 <main>
