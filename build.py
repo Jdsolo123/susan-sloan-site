@@ -91,7 +91,7 @@ nav{gap:0 1.25rem;padding:.35rem .75rem;font-size:1.05rem}
 nav a{padding:.45rem 0;line-height:1.4}
 h2{font-size:2.1rem;padding-top:4.5rem}
 figure{min-height:0;padding:1.75rem 6vw}
-figure img[src*="triptych"]{width:calc(100% + 12vw);max-width:none}
+figure img[src*="triptych"]{width:calc(100% + 6vw);max-width:none}
 }
 </style></head><body>
 <nav><a href="#paintings">Painting</a><a href="#jewelry">Jewelry</a><a href="#about">About</a><a href="#museums">Museums and shows</a><a href="#contact">Contact</a></nav>
