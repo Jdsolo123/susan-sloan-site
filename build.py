@@ -1,4 +1,4 @@
-"""Builds three colour versions of the site mockup. Images load from the existing sites."""
+"""Builds the gray site. Images load from the existing sites."""
 from html import escape
 from pathlib import Path
 
@@ -25,8 +25,6 @@ PAINTINGS = [
 # id, file width, file height, then left, top, width, height of the photo inside the black bars
 JEWELRY_BOXES = "724,400,600,0,0,400,600;726,400,600,0,0,400,600;727,400,600,0,0,400,600;739,400,400,0,78,400,256;740,400,400,66,0,268,400;741,400,400,0,66,400,268;742,400,400,66,19,267,381;743,400,400,66,0,268,400;744,400,400,0,72,389,262;745,400,400,67,27,266,373;746,400,400,0,66,400,268;747,400,400,0,3,400,397;748,400,400,66,0,267,400;749,400,400,66,0,268,400;750,400,400,66,0,268,400;751,400,400,0,71,400,265;752,400,400,0,66,400,268;753,400,400,66,0,268,400;754,400,400,0,66,400,268;755,400,400,66,2,268,398"
 THEMES = {
-    "cream": dict(frame="#000", bg="#f6f2ea", ink="#1d1a17", soft="#635b52", sig="mix-blend-mode:multiply", flip="invert(1)"),
-    "black": dict(frame="#f1ece4", bg="#0d0c0b", ink="#f1ece4", soft="#a89f94", sig="mix-blend-mode:screen", flip="invert(0)"),
     "gray": dict(frame="#000", bg="#8f8c87", ink="#080807", soft="#1c1a18", sig="mix-blend-mode:multiply", flip="invert(1)"),
 }
 
