@@ -4,7 +4,7 @@ from pathlib import Path
 
 OUT = Path(__file__).parent / "versions"
 K = "https://images.squarespace-cdn.com/content/v1/63ae18654f239c3c9d17c5b3/"
-S = "https://www.susankassonsloan.com/s/"
+S = "img/old/"
 
 PAINTINGS = [
     ("Red", "40 × 48 in", "Acrylic on canvas", "img/red.jpg"),
@@ -170,7 +170,7 @@ def build() -> None:
         n, file_w, _, left, top, w, h = map(int, box.split(","))
         soft = " soft" if n in LIGHT_BACKDROP else ""
         tiles.append(
-            f'<div class="jewel{soft}" style="aspect-ratio:{w}/{h}"><img src="{S}cc_images/cache_{1807000 + n}.jpg" '
+            f'<div class="jewel{soft}" style="aspect-ratio:{w}/{h}"><img src="{S}cache_{1807000 + n}.jpg" '
             f'style="width:{file_w / w:.2%};margin:-{top / w:.2%} 0 0 -{left / w:.2%}" alt="Jewelry by Susan Kasson Sloan"></div>'
         )
     jewels = "".join(tiles)
